@@ -8,7 +8,7 @@ It runs for free on GitHub Actions every weekday after the US close and updates 
 
 | iNAV | QQQ close | Premium / discount | Official NAV |
 |---|---|---|---|
-| $634.79 | $634.84 | +0.8 bp | $631.90 (2026-12-14) |
+| $634.79 | $634.84 | +0.8 bp | $640.69 (2026-12-11) |
 
 ![Premium / discount chart](output/chart.png)
 
