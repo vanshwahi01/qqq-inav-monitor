@@ -4,11 +4,11 @@ Rebuilds the value of the Invesco QQQ ETF from its daily holdings and compares i
 It runs for free on GitHub Actions every weekday after the US close and updates this page.
 
 <!-- latest:start -->
-**As of December 16, 2026**
+**As of December 17, 2026**
 
 | iNAV | QQQ close | Premium / discount | Official NAV |
 |---|---|---|---|
-| $639.25 | $638.94 | -4.8 bp | $639.25 (2026-12-16) |
+| $667.34 | $667.39 | +0.7 bp | $667.34 (2026-12-17) |
 
 ![Premium / discount chart](output/chart.png)
 
@@ -16,16 +16,16 @@ It runs for free on GitHub Actions every weekday after the US close and updates 
 
 | Ticker | Weight | Close | Move | Contrib. |
 |---|---|---|---|---|
-| AAPL | 8.37% | $326.57 | +0.00% | +0.0 bp |
-| MSFT | 5.51% | $422.29 | +0.00% | +0.0 bp |
-| NVDA | 5.23% | $123.28 | +0.00% | +0.0 bp |
-| AMZN | 4.74% | $250.29 | +0.00% | +0.0 bp |
-| MU | 4.39% | $801.79 | +0.00% | +0.0 bp |
-| AMD | 3.60% | $454.45 | +0.00% | +0.0 bp |
-| META | 3.54% | $677.91 | +0.00% | +0.0 bp |
-| TSLA | 3.36% | $363.56 | +0.00% | +0.0 bp |
-| SPCX | 3.06% | $147.21 | +0.00% | +0.0 bp |
-| AVGO | 3.01% | $360.68 | +0.00% | +0.0 bp |
+| AAPL | 8.07% | $328.73 | +0.00% | +0.0 bp |
+| NVDA | 5.60% | $137.77 | +0.00% | +0.0 bp |
+| MSFT | 5.49% | $439.20 | +0.00% | +0.0 bp |
+| AMZN | 4.71% | $259.43 | +0.00% | +0.0 bp |
+| MU | 4.51% | $859.81 | +0.00% | +0.0 bp |
+| AMD | 3.85% | $507.18 | +0.00% | +0.0 bp |
+| META | 3.52% | $703.80 | +0.00% | +0.0 bp |
+| TSLA | 3.32% | $376.03 | +0.00% | +0.0 bp |
+| AVGO | 3.11% | $389.05 | +0.00% | +0.0 bp |
+| SPCX | 3.04% | $152.41 | +0.00% | +0.0 bp |
 
 </details>
 <!-- latest:end -->
