@@ -8,7 +8,7 @@ It runs for free on GitHub Actions every weekday after the US close and updates 
 
 | iNAV | QQQ close | Premium / discount | Official NAV |
 |---|---|---|---|
-| $680.72 | $680.84 | +1.7 bp | $677.36 (2026-12-23) |
+| $680.72 | $680.84 | +1.8 bp | $680.72 (2026-12-24) |
 
 ![Premium / discount chart](output/chart.png)
 
@@ -16,16 +16,16 @@ It runs for free on GitHub Actions every weekday after the US close and updates 
 
 | Ticker | Weight | Close | Move | Contrib. |
 |---|---|---|---|---|
-| AAPL | 7.50% | $345.67 | +0.95% | +7.1 bp |
-| MSFT | 5.15% | $466.63 | +1.40% | +7.2 bp |
-| NVDA | 5.11% | $141.83 | +0.72% | +3.7 bp |
-| AMZN | 4.45% | $274.21 | +0.35% | +1.6 bp |
-| AVGO | 4.30% | $398.38 | -0.32% | -1.4 bp |
-| META | 3.64% | $736.89 | +0.91% | +3.3 bp |
-| SPCX | 3.55% | $155.15 | +0.15% | +0.6 bp |
-| MU | 3.53% | $760.19 | -1.41% | -5.0 bp |
-| AMD | 3.51% | $481.10 | -1.34% | -4.7 bp |
-| TSLA | 3.51% | $393.52 | -0.13% | -0.5 bp |
+| AAPL | 7.53% | $345.67 | +0.00% | +0.0 bp |
+| MSFT | 5.20% | $466.63 | +0.00% | +0.0 bp |
+| NVDA | 5.12% | $141.83 | +0.00% | +0.0 bp |
+| AMZN | 4.45% | $274.21 | +0.00% | +0.0 bp |
+| AVGO | 4.27% | $398.38 | +0.00% | +0.0 bp |
+| META | 3.66% | $736.89 | +0.00% | +0.0 bp |
+| SPCX | 3.54% | $155.15 | +0.00% | +0.0 bp |
+| TSLA | 3.49% | $393.52 | +0.00% | +0.0 bp |
+| MU | 3.46% | $760.19 | +0.00% | +0.0 bp |
+| AMD | 3.45% | $481.10 | +0.00% | +0.0 bp |
 
 </details>
 <!-- latest:end -->
